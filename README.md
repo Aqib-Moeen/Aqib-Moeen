@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently a Robotics and Ai students at University of Lahore
+Aspiring Robotics & AI Engineer passionate about building intelligent machines. I work with ROS, Machine Learning, Embedded Systems, and Python to bridge the gap between software intelligence and physical hardware. Currently exploring autonomous systems, computer vision, and deep learning. Based in Pakistan 🇵🇰 — open to research collaborations, open-source contributions, and exciting robotics projects.
 
 
 ## 🌐 Socials:
